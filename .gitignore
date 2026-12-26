@@ -1,3 +1,27 @@
 
 # graphify-axet
 .graphify/
+# Byte-compiled / virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# Testes e cobertura
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Artefatos locais do pipeline e SQLite
+dados.db
+dados.db-journal
+dados.db-wal
+dados.db-shm
+output/
+
+# Editores / sistema
+.vscode/
+.DS_Store
+Thumbs.db
