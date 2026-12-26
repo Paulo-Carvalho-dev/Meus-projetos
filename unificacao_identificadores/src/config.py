@@ -1,6 +1,6 @@
 from pathlib import Path
 
-BASE_DIR = Path(__file__).resolve().parent
+BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_RAW_DIR = BASE_DIR / "data" / "raw"
 DB_PATH = BASE_DIR / "dados.db"
 DADOS_TXR_PATH = DATA_RAW_DIR / "dados.txt"
